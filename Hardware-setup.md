@@ -10,7 +10,7 @@
 [Water Sensing Cable 2](http://s.click.aliexpress.com/e/_s5bog1)<br/>
 
 <a href="http://s.click.aliexpress.com/e/_s5bog1">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%2f0C.jpg" width="250">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/water_cable2.jpg" width="250">
 </a> </br></br>
 
 
