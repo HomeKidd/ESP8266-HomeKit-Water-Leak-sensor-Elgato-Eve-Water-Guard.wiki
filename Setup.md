@@ -14,10 +14,10 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/Image_2.png" width="700"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/homekid_water.PNG" width="650"/> </br></br>
 
 <br/><br/>
-Default  HomeKit code is `714-01-856`.
+Default  HomeKit code is `471-12-088`.
 <br/>
 <br/>
 Also You can scan this HomeKit QR code:
@@ -33,7 +33,7 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the DHT22 and/or the iAQ Core-C sensor doesn't work properly, HomeKit will nofify you about this problem!</br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/fault.PNG" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/alert.PNG" width="700"/> </br></br>
 
 
 
@@ -42,7 +42,7 @@ I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the D
 ### Resetting device to factory defaults <br/> 
 The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec!** <br/>
 
-_**Note:** Single pressing the same button will toggle the LED strip ON or OFF_
+_**Note:** Single pressing the same button will toggle the alert ON or OFF_
  <br/><br/>
 All configured settings has been removed and device is restarting. This removes HomeKit and Wi-Fi settings, and your device will go to Access Point mode next time in order to reconfigure Wi-Fi.
 
