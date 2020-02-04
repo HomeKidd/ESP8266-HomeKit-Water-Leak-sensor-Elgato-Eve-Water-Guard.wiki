@@ -7,6 +7,14 @@
 [AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s) **or** [CJMCU AMS iAQ Core-C board](http://s.click.aliexpress.com/e/pQBT3YhS)<br/>
 [DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/><br/>
+**Water Leak Sensing cable**<br/>
+[Water Sensing Cable 1](http://s.click.aliexpress.com/e/_rQZMJR)<br/>
+[Water Sensing Cable 2](http://s.click.aliexpress.com/e/_s5bog1)<br/>
+
+<a href="http://s.click.aliexpress.com/e/_s5bog1">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/IAQ-CORE%2f0C.jpg" width="250">
+</a> </br></br>
+
 
 ### Connections
 
