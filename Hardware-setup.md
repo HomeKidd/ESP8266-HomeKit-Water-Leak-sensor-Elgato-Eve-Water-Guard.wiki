@@ -4,8 +4,6 @@
 
 [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
-[AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s) **or** [CJMCU AMS iAQ Core-C board](http://s.click.aliexpress.com/e/pQBT3YhS)<br/>
-[DHT22 or AM2302](http://s.click.aliexpress.com/e/bfv69KpK)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/><br/>
 **Water Leak Sensing cable**<br/>
 [Water Sensing Cable 1](http://s.click.aliexpress.com/e/_rQZMJR)<br/>
