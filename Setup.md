@@ -23,7 +23,7 @@ Default  HomeKit code is `714-01-856`.
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/waterguard_qrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/waterguard_qrcode.png" width="250"> <br/>
 
 
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured)_
