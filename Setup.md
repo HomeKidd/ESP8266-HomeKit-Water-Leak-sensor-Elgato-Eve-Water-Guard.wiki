@@ -29,9 +29,9 @@ Also You can scan this HomeKit QR code:
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured)_
  <br/> 
 
-### Sensor Fault Detection
+### Muting Alarm
 
-I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the DHT22 and/or the iAQ Core-C sensor doesn't work properly, HomeKit will nofify you about this problem!</br></br>
+You can mute the alarm within the Eve app _(currently not implemented)_</br></br>
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/alert.PNG" width="700"/> </br></br>
 
