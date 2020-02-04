@@ -14,7 +14,7 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/homekid_water.PNG" width="650"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Water-Leak-sensor-Elgato-Eve-Water-Guard/raw/master/images/homekid_water.PNG" width="350"/> </br></br>
 
 <br/><br/>
 Default  HomeKit code is `471-12-088`.
